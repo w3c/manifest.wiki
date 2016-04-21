@@ -1,1 +1,21 @@
-This page documents proprietary extensions to the web manifest format. 
+This page documents standardized and proprietary extensions to the web manifest format. 
+
+If adding a new member, please provide the name, and brief description, and a link to either the specification or documentation the describes what the member does. If it's a enumerated member (i.e., one that takes discreet values), please briefly describe those values. 
+
+For example:
+
+```Markdown
+### The `moz_fruits` member
+A Mozilla proprietary extension that allows your app to smell like either an "apple", "orange", or "banana". 
+Information about the `moz_fruits` member can be found on [`moz_fruits` MDN page](https://developer.mozilla.org/moz_fruits).
+```
+
+## Standardized extensions 
+These are extensions that are at least Working Drafts.
+ 
+None yet.
+
+## Proprietary Extensions
+These are vendor-specific extensions. 
+
+None yet.
