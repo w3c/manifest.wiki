@@ -1,0 +1,1 @@
+This page documents proprietary extensions to the web manifest format. 
