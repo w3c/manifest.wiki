@@ -6,8 +6,10 @@ For example:
 
 ```Markdown
 ### The `moz_fruits` member
-A Mozilla proprietary extension that allows your app to smell like either an "apple", "orange", or "banana". 
-Information about the `moz_fruits` member can be found on [`moz_fruits` MDN page](https://developer.mozilla.org/moz_fruits).
+A Mozilla proprietary extension that allows your app to smell 
+like either an "apple", "orange", or "banana". 
+Information about the `moz_fruits` member can be found 
+on [`moz_fruits` MDN page](https://developer.mozilla.org/moz_fruits).
 ```
 
 ## Standardized extensions 
