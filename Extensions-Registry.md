@@ -24,4 +24,8 @@ These are vendor-specific extensions.
 A proprietary extension related to Google Cloud Messaging.
 More information may be found at: https://developers.google.com/cloud-messaging/gcm
 
+### The `gcm_user_visible_only` member
+A deprecated proprietary extension related to Google Cloud Messaging.
+More information may be found at: https://www.chromestatus.com/feature/5778950739460096
+
 None yet.
