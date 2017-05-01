@@ -20,4 +20,8 @@ None yet.
 ## Proprietary Extensions
 These are vendor-specific extensions. 
 
+### The `gcm_sender_id` member
+A proprietary extension related to Google Cloud Messaging.
+More information may be found at: https://developers.google.com/cloud-messaging/gcm
+
 None yet.
