@@ -20,10 +20,12 @@ None yet.
 ## Proprietary Extensions
 These are vendor-specific extensions. 
 
-### The `gcm_sender_id` member
+### Google
+
+#### The `gcm_sender_id` member
 A proprietary extension related to Google Cloud Messaging.
 More information may be found at: https://developers.google.com/cloud-messaging/gcm
 
-### The `gcm_user_visible_only` member
-A deprecated proprietary extension related to Google Cloud Messaging.
+#### `gcm_user_visible_only` member (**DEPRECATED**)
+A proprietary extension related to Google Cloud Messaging.
 More information may be found at: https://www.chromestatus.com/feature/5778950739460096
