@@ -20,8 +20,8 @@ These are values that are at least Working Drafts.
 * `"fitness"`
 * `"food"`
 * `"games"`
-* `"government"`: government and politics
-* `"health"`: health and fitness
+* `"government"`
+* `"health"`
 * `"kids"`
 * `"lifestyle"`
 * `"magazines"`
