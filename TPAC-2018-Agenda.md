@@ -29,3 +29,6 @@
   * Minimum size
   * Tabbed application mode
   * Back button
+* Outstanding issues
+  * Multiple scopes (shared issue with Service Worker)
+  * start_url default is not deterministic (based on the document URL)
