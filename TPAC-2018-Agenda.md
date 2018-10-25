@@ -9,6 +9,12 @@
   * We don't consider Edge as a user agent (since you cannot install from Edge). However, Microsoft's [PWABuilder](https://www.pwabuilder.com/) and BingBot translate Web App Manifests to the Windows Store.
   * Samsung Internet (uses Chromium, but separate manifest implementation)
   * Opera (uses Chromium, but separate manifest implementation)
+* Major implementing sites
+  * Instagram
+  * Twitter
+  * Google Maps
+  * Telegram
+  * Android Messages
 * What's preventing us from going to CR
   * Testing
   * Action items
