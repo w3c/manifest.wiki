@@ -1,3 +1,5 @@
+For presentation at [WebPlat on 2018-10-26](https://github.com/w3c/WebPlatformWG/issues/120).
+
 * Implementation update
   * Chrome on Android, Chrome OS, Windows, Linux (Mac to follow)
   * Firefox on Android
@@ -28,9 +30,9 @@
   * Action items
     * Create the test suite
 * Outstanding feature requests
-  * Minimum size
+  * Minimum size [#436](https://github.com/w3c/manifest/issues/436)
   * Tabbed application mode
-  * Back button
+  * Back button [#693](https://github.com/w3c/manifest/issues/693)
 * Outstanding issues
   * Multiple scopes (shared issue with Service Worker) [#449](https://github.com/w3c/manifest/issues/449)
   * start_url default is not deterministic (based on the document URL) [#669](https://github.com/w3c/manifest/issues/669)
