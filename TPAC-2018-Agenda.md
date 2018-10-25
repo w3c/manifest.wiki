@@ -1,7 +1,3 @@
-* Status update (changes in past 12 months)
-  * Breaking change: Scope change (default scope) [#647](https://github.com/w3c/manifest/issues/647)
-  * Optional new feature: Maskable icons [#657](https://github.com/w3c/manifest/issues/657)
-  * Breaking change: Opening out-of-scope links [#701](https://github.com/w3c/manifest/issues/701)
 * Implementation update
   * Chrome on Android, Chrome OS, Windows, Linux (Mac to follow)
   * Firefox on Android
@@ -16,15 +12,21 @@
   * Telegram
   * Android Messages
   * Starbucks
+* Status update (changes in past 12 months)
+  * Breaking change: Scope change (default scope) [#647](https://github.com/w3c/manifest/issues/647)
+  * Optional new feature: Maskable icons [#657](https://github.com/w3c/manifest/issues/657)
+  * Breaking change: Opening out-of-scope links [#701](https://github.com/w3c/manifest/issues/701)
 * What's preventing us from going to CR
   * Testing
-  * Action items
   * At-risk features
     * beforeinstallprompt
     * serviceworker
     * Store metadata (categories, iarc_rating_id, screenshots)
     * purpose: maskable
+    * Propose to leave these in for one year, and ask browser vendors to implement or reject them
   * Defining the JSON format with WebIDL (issue with error handling)
+  * Action items
+    * Create the test suite
 * Outstanding feature requests
   * Minimum size
   * Tabbed application mode
