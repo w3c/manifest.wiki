@@ -32,5 +32,5 @@
   * Tabbed application mode
   * Back button
 * Outstanding issues
-  * Multiple scopes (shared issue with Service Worker)
-  * start_url default is not deterministic (based on the document URL)
+  * Multiple scopes (shared issue with Service Worker) [#449](https://github.com/w3c/manifest/issues/449)
+  * start_url default is not deterministic (based on the document URL) [#669](https://github.com/w3c/manifest/issues/669)
