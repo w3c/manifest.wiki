@@ -3,6 +3,12 @@
   * Optional new feature: Maskable icons [#657](https://github.com/w3c/manifest/issues/657)
   * Breaking change: Opening out-of-scope links [#701](https://github.com/w3c/manifest/issues/701)
 * Implementation update
+  * Chrome on Android, Chrome OS, Windows, Linux (Mac to follow)
+  * Firefox on Android
+  * Safari on iOS
+  * We don't consider Edge as a user agent (since you cannot install from Edge). However, Microsoft's [PWABuilder](https://www.pwabuilder.com/) and BingBot translate Web App Manifests to the Windows Store.
+  * Samsung Internet (uses Chromium, but separate manifest implementation)
+  * Opera (uses Chromium, but separate manifest implementation)
 * What's preventing us from going to CR
   * Testing
   * Action items
