@@ -1,7 +1,7 @@
 * Status update (changes in past 12 months)
-  * Breaking change: Scope change (default scope) #647
-  * Optional new feature: Maskable icons #657
-  * Breaking change: Opening out-of-scope links #701
+  * Breaking change: Scope change (default scope) [#647](https://github.com/w3c/manifest/issues/647)
+  * Optional new feature: Maskable icons [#657](https://github.com/w3c/manifest/issues/657)
+  * Breaking change: Opening out-of-scope links [#701](https://github.com/w3c/manifest/issues/701)
 * Implementation update
 * What's preventing us from going to CR
   * Testing
