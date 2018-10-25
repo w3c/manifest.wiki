@@ -15,6 +15,7 @@
   * Google Maps
   * Telegram
   * Android Messages
+  * Starbucks
 * What's preventing us from going to CR
   * Testing
   * Action items
