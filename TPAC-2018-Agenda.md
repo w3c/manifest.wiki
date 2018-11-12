@@ -31,7 +31,7 @@ For presentation at [WebPlat on 2018-10-26](https://github.com/w3c/WebPlatformWG
     * Create the test suite
 * Outstanding feature requests
   * Minimum size [#436](https://github.com/w3c/manifest/issues/436)
-  * Tabbed application mode
+  * Tabbed application mode [#737](https://github.com/w3c/manifest/issues/737)
   * Back button [#693](https://github.com/w3c/manifest/issues/693)
 * Outstanding issues
   * Multiple scopes (shared issue with Service Worker) [#449](https://github.com/w3c/manifest/issues/449)
