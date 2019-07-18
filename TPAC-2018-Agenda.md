@@ -20,7 +20,7 @@ For presentation at [WebPlat on 2018-10-26](https://github.com/w3c/WebPlatformWG
   * Breaking change: Opening out-of-scope links [#701](https://github.com/w3c/manifest/issues/701)
 * What's preventing us from going to CR
   * Testing
-  * At-risk features
+  * [[At-risk features|Manifest feature implementation table]]
     * beforeinstallprompt
     * serviceworker
     * Store metadata (categories, iarc_rating_id, screenshots)
