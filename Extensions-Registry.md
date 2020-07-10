@@ -15,7 +15,7 @@ on [`moz_fruits` MDN page](https://developer.mozilla.org/moz_fruits).
 ## Standardized extensions 
 These are extensions that are at least Working Drafts.
  
-None yet.
+* **[App Information](https://github.com/w3c/manifest-app-info)** - Provides additional metadata related to how a web application may be presented in the context of a digital storefront, installation dialog, or other surfaces where this web application may be marketed or distributed.
 
 ## Proprietary Extensions
 These are vendor-specific extensions. 
