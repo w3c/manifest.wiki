@@ -5,3 +5,5 @@ This page represents the currently known possible values for the platform member
  * `"itunes"`: [iTunes App Store](https://itunes.apple.com/us/genre/ios/).
  * `"webapp"`: [Web apps](https://www.w3.org/TR/appmanifest/).
  * `"windows"`: [Windows App Store](https://www.microsoft.com/en-us/store/apps).
+ * `"f-droid"`: [F-droid](https://f-droid.org/).
+ * `"amazon"`: [Amazon App Store](https://www.amazon.com/gp/browse.html?node=2350149011).
