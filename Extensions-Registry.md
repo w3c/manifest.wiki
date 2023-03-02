@@ -22,10 +22,23 @@ These are vendor-specific extensions.
 
 ### Google
 
-#### The `gcm_sender_id` member
+#### `gcm_sender_id` member
 A proprietary extension related to Google Cloud Messaging.
 More information may be found at: https://developers.google.com/cloud-messaging/gcm
 
 #### `gcm_user_visible_only` member (**DEPRECATED**)
 A proprietary extension related to Google Cloud Messaging.
 More information may be found at: https://www.chromestatus.com/feature/5778950739460096
+
+#### `ovr_package_name` member
+A proprietary extension in the Oculus VR browser. Specifies the Android package name associated with the app. Described at [PWAs on Oculus Quest 2](https://web.dev/pwas-on-oculus-2/#:~:text=ovr_package_name).
+
+#### `ovr_multi_tab_enabled` member
+A proprietary extension in the Oculus VR browser. Allows the PWA to be used in a multi-tab window. Described at [PWAs on Oculus Quest 2](https://web.dev/pwas-on-oculus-2/#:~:text=ovr_multi_tab_enabled).
+
+Nothing specific to Oculus or VR. Appears to be serving the same role as the standards-track [tabbed display mode](https://github.com/WICG/manifest-incubations/blob/gh-pages/tabbed-mode-explainer.md) proposal.
+
+#### `ovr_scope_extensions` member
+A proprietary extension in the Oculus VR browser. Allows additional URLs to be added to the manifest scope. Described at [PWAs on Oculus Quest 2](https://web.dev/pwas-on-oculus-2/#:~:text=ovr_scope_extensions).
+
+Nothing specific to Oculus or VR. Appears to be serving the same role as the standards-track [scope extensions](https://github.com/WICG/manifest-incubations/blob/gh-pages/scope_extensions-explainer.md) proposal.
