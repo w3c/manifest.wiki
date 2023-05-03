@@ -1,1 +1,1 @@
-This needs more settings like "This needs more settings like "edge_web_store", "safari_web_store" and "google_workspace"edge_web_store", "safari_web_store" and "google_workspace"
+"This needs more settings like "edge_web_store", "safari_web_store" and "google_workspace"edge_web_store"
