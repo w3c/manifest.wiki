@@ -1,5 +1,3 @@
-# Security and Privacy Self-Review — Web Application Manifest
-
 Responses to the [W3C Security and Privacy Questionnaire](https://www.w3.org/TR/security-privacy-questionnaire/) for the [Web Application Manifest](https://w3c.github.io/manifest/) specification, prepared for the Candidate Recommendation transition.
 
 ## 2.1 What information does this feature expose, and for what purposes?
